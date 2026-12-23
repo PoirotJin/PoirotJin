@@ -19,7 +19,7 @@
 I build **physical simulation infrastructure, motion generation & retargeting pipelines, and real-robot evaluation/adaptation systems** for humanoid and embodied robots:
 
 - **Heterogeneous GPU Simulation** — Topology-aware compilation and adaptive contact-pool management on `MuJoCo Warp`
-- **Real-Robot Evaluation & Adaptation** — Onboard IMU/encoder dynamics identification, online delay compensation, and paired hardware testing (`Unitree G1`)
+- **Real-Robot Evaluation & Adaptation** — Onboard IMU/encoder dynamics identification, online delay compensation, and paired hardware testing (`Unitree G1`, `CASBOT 02`)
 - **Motion Generation, Retargeting & Physics-Gated Agents** — Typed motion programs, GPU-vectorized primal-dual spectral retargeting, and auditable dynamics-gated validation workflows
 - **Whole-Body Control & Distillation** — Decoupled privileged policy distillation and representation supervision for humanoid locomotion and tracking
 
@@ -41,4 +41,4 @@ I build **physical simulation infrastructure, motion generation & retargeting pi
 
 ### Tech Stack
 
-`Python` · `C++` · `PyTorch` · `MuJoCo / MuJoCo Warp` · `Reinforcement Learning` · `Flow Matching` · `System Identification` · `Unitree G1` · `CLI / MCP Tooling`
+`Python` · `C++` · `PyTorch` · `MuJoCo / MuJoCo Warp` · `Reinforcement Learning` · `Flow Matching` · `System Identification` · `Unitree G1` · `CASBOT 02` · `CLI / MCP Tooling`

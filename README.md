@@ -1,6 +1,6 @@
 <div align="center">
 
-# Fangcheng Jin (金方程)
+# Fangcheng Jin
 
 **Ph.D. Student @ Institute of Automation, Chinese Academy of Sciences (CASIA / UCAS)**  
 *Beijing Key Laboratory of Industrial Embodied Intelligence · Advised by Prof. Guodong Yang*  
